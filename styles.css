@@ -1,0 +1,150 @@
+/* Samurai Theme CSS with English Samurai-style font */
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');
+
+/* Body setup */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif; /* clean English text for inputs */
+    background: linear-gradient(120deg, #1c1c1c, #2e0000); /* Dark red-black gradient */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #fff;
+    background-image: url('https://c4.wallpaperflare.com/wallpaper/653/194/366/samurai-japan-japanese-digital-art-artwork-hd-wallpaper-preview.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Container */
+.container {
+    background: rgba(0, 0, 0, 0.85);
+    border: 2px solid #c71515; /* crimson red border */
+    border-radius: 20px;
+    padding: 40px 50px;
+    width: 400px;
+    box-shadow: 0 0 30px rgba(199, 21, 21, 0.5);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Heading - Samurai English-style brush font */
+.container h2 {
+    font-family: 'Kaushan Script', cursive; /* Brush-style English font */
+    font-size: 36px;
+    color: #f5deb3; /* golden wheat for a classic touch */
+    text-shadow: 2px 2px 5px #800000;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+/* Labels */
+label {
+    display: block;
+    text-align: left;
+    font-weight: 600;
+    color: #ff4500; /* fiery red */
+    margin-top: 10px;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 8px 0 5px 0;
+    border: 2px solid #ff6347; /* tomato red */
+    border-radius: 12px;
+    outline: none;
+    font-size: 16px;
+    background: rgba(20,20,20,0.7);
+    color: #fff;
+    transition: all 0.3s ease;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Input focus */
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #ffd700; /* gold */
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+}
+
+/* Error messages */
+.error {
+    color: #ff4f4f;
+    font-size: 14px;
+    margin: 2px 0 5px 0;
+}
+
+/* Success message */
+.success {
+    background-color: #2e2e2e;
+    color: #00ff99;
+    border-radius: 12px;
+    padding: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0 0 10px #00ff99;
+    font-weight: 500;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: linear-gradient(45deg, #c71515, #ff4500);
+    border: none;
+    border-radius: 15px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(199, 21, 21, 0.5);
+}
+
+/* Button hover */
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(255, 69, 0, 0.7);
+}
+
+/* Decorative Samurai accents */
+.container::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    left: -50px;
+    width: 500px;
+    height: 500px;
+    background: url('https://i.ibb.co/9TqkZh5/samurai-sword.png') no-repeat center;
+    background-size: contain;
+    opacity: 0.1;
+    z-index: -1;
+}
+
+.container::after {
+    content: '';
+    position: absolute;
+    bottom: -50px;
+    right: -50px;
+    width: 500px;
+    height: 500px;
+    background: url('https://i.ibb.co/zP1fY1b/sakura-branch.png') no-repeat center;
+    background-size: contain;
+    opacity: 0.1;
+    z-index: -1;
+}
+
+/* Responsive adjustments */
+@media (max-width: 500px) {
+    .container {
+        width: 90%;
+        padding: 30px 20px;
+    }
+}
